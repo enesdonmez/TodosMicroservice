@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TodosMicroservice.Categories.WebAPI/TodosMicroservice.Categories.WebAPI.csproj" />
+  <Project Path="TodosMicroservice.Ocelot.Gateway/TodosMicroservice.Ocelot.Gateway.csproj" />
+  <Project Path="TodosMicroservice.Todos.WebAPI/TodosMicroservice.Todos.WebAPI.csproj" />
+</Solution>
